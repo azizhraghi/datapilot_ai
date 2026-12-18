@@ -1,0 +1,12 @@
+.env
+.venv/
+.vendor/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+.datapilot/
+
